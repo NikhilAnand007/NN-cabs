@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NN Cabs – Nilgiri Chariot Travels, Mettupalayam</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111318;--bg2:#0c0e13;--card:#1e2025;--card2:#282a2f;--amber:#f5b82e;--gold:#ffd993;--tx:#e2e2e9;--mut:#c4c6d1;--bd:rgba(80,69,52,.4);--bd2:rgba(80,69,52,.6)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Inter,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.w{max-width:1280px;margin:0 auto;padding:0 48px}
+.pj{font-family:'Plus Jakarta Sans',sans-serif}
+.eye{font:700 11px 'Plus Jakarta Sans',sans-serif;letter-spacing:1.1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+h2{font:600 36px/44px 'Plus Jakarta Sans',sans-serif;letter-spacing:-.54px}
+.sub{color:var(--mut);font-size:15px;line-height:24px;margin-top:8px}
+section{padding:96px 0}
+.alt{background:var(--bg2);border-top:1px solid rgba(80,69,52,.2);border-bottom:1px solid rgba(80,69,52,.2)}
+.ctr{text-align:center;max-width:768px;margin:0 auto 64px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;font:600 14px Inter;letter-spacing:.14px;padding:12px 20px;cursor:pointer;border:1px solid transparent;transition:.2s}
+.b1{background:var(--amber);color:#261900}.b1:hover{filter:brightness(1.1)}
+.b2{background:var(--card2);border-color:var(--bd2);color:var(--tx)}.b2:hover{border-color:var(--amber)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px}
+.pill{background:rgba(17,19,24,.8);backdrop-filter:blur(6px);border:1px solid rgba(80,69,52,.4);border-radius:99px;font:700 11px 'Plus Jakarta Sans';letter-spacing:.88px;color:var(--gold);padding:4px 12px;text-transform:uppercase}
+.tag{background:var(--card2);border-radius:4px;font:700 11px 'Plus Jakarta Sans';letter-spacing:.88px;color:var(--mut);padding:4px 10px;white-space:nowrap}
+.ph{background:linear-gradient(135deg,#2a3a2f,#1b2a35);background-size:cover;background-position:center}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(17,19,24,.9);backdrop-filter:blur(6px);border-bottom:1px solid rgba(80,69,52,.3)}
+.hd{height:80px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo b{display:block;font:700 20px/28px 'Plus Jakarta Sans';color:var(--gold);letter-spacing:-.5px}
+.logo small{font:500 11px/14px 'Plus Jakarta Sans';color:var(--mut);letter-spacing:.55px}
+nav{display:flex;gap:32px}
+nav a{font:600 14px Inter;color:var(--mut);padding:6px 0;border-bottom:2px solid transparent}
+nav a.on,nav a:hover{color:var(--gold);border-color:var(--gold)}
+.act{display:flex;gap:12px;align-items:center}
+.tel{color:var(--gold);font:600 14px Inter;padding:8px 12px}
+.wa{width:34px;height:34px;border-radius:8px;background:rgba(37,211,102,.2);display:grid;place-items:center;color:#25d366;font-size:16px}
+.burger{display:none;background:none;border:1px solid var(--bd2);color:var(--tx);border-radius:8px;padding:8px 12px;font-size:18px;cursor:pointer}
+/* hero */
+.hero{position:relative;padding:160px 0 144px;overflow:hidden}
+.hero .bgi{position:absolute;inset:0;z-index:0}
+.hero .bgi:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#111318,rgba(17,19,24,.6) 50%,rgba(17,19,24,.8)),linear-gradient(to right,#111318,rgba(17,19,24,.4) 50%,rgba(17,19,24,0))}
+.hero .w{position:relative;z-index:1}
+.hin{max-width:768px;display:flex;flex-direction:column;gap:24px}
+.ey{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ey .p{display:flex;gap:8px;align-items:center;background:rgba(30,32,37,.9);border:1px solid var(--bd);border-radius:99px;padding:5px 13px;font:700 11px 'Plus Jakarta Sans';letter-spacing:1.1px;color:var(--gold);text-transform:uppercase}
+.ey .p i{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.ey span{font:700 11px 'Plus Jakarta Sans';letter-spacing:.88px;color:rgba(196,198,209,.8)}
+h1{font:700 56px/64px 'Plus Jakarta Sans';letter-spacing:-1.12px}
+h1 em{font-style:normal;color:var(--amber)}
+.hin>p{font-size:18px;line-height:29px;color:var(--mut);max-width:672px}
+.ctas{display:flex;flex-wrap:wrap;gap:16px;align-items:center;padding-top:8px}
+.ctas .b1{padding:14px 28px;box-shadow:0 0 12px rgba(245,184,46,.25)}
+.ctas .b2{padding:14px 28px;border-color:rgba(37,211,102,.4)}
+.ctas .ln{color:var(--mut);font:500 14px Inter;padding:14px 16px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 24px;border-top:1px solid rgba(80,69,52,.3);padding-top:25px;font:500 12px Inter;color:var(--mut);letter-spacing:.24px}
+.trust i{font-style:normal;color:var(--amber);margin-right:8px}.trust .d{color:#504534}
+/* about */
+.ab{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center}
+.vis{position:relative;border:1px solid rgba(80,69,52,.5);border-radius:16px;overflow:hidden;min-height:580px;box-shadow:0 25px 50px -12px rgba(0,0,0,.25)}
+.vis:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#111318,transparent 50%);opacity:.8}
+.vis .ov{position:absolute;z-index:2;left:24px;right:24px;bottom:24px;background:rgba(30,32,37,.9);backdrop-filter:blur(6px);border:1px solid rgba(80,69,52,.5);border-radius:12px;padding:17px;display:flex;gap:12px;align-items:center}
+.vis .n{width:38px;height:40px;border-radius:8px;background:rgba(245,184,46,.2);color:var(--gold);font:700 20px Inter;display:grid;place-items:center}
+.vis b{font:600 14px Inter;display:block}.vis small{font-size:13px;color:var(--mut)}
+.nar p.t{font-size:18px;line-height:29px;color:var(--mut);margin:24px 0}
+.f3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-top:16px}
+.f3 div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:21px}
+.f3 .i{font-size:22px;color:var(--amber)}
+.f3 h4{font:600 20px/28px 'Plus Jakarta Sans';padding-top:4px;margin:8px 0}
+.f3 p{font-size:13px;line-height:20px;color:var(--mut)}
+/* vehicles */
+.vh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:64px}
+.chip{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:9px 17px;font:700 11px 'Plus Jakarta Sans';letter-spacing:.88px;color:var(--mut)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.veh{overflow:hidden;border-color:var(--bd2);padding:1px}
+.veh .im{height:288px;position:relative;border-radius:15px 15px 0 0}
+.veh .im .pill{position:absolute;left:16px;top:16px}
+.veh .im .pr{position:absolute;right:16px;bottom:16px;background:rgba(40,42,47,.9);backdrop-filter:blur(6px);border:1px solid rgba(80,69,52,.4);border-radius:8px;padding:7px 13px;font:500 12px Inter}
+.veh .im .pr b{color:var(--gold);font-weight:600}
+.veh .bd{padding:32px}
+.veh .tp{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.veh h3{font:700 24px/32px 'Plus Jakarta Sans';letter-spacing:-.24px}
+.veh .su{font-size:13px;line-height:20px;color:var(--mut);padding:8px 0 16px}
+.specs{display:flex;gap:12px;border-top:1px solid rgba(80,69,52,.3);border-bottom:1px solid rgba(80,69,52,.3);padding:17px 0;margin-bottom:24px;font:500 12px Inter;color:var(--mut);flex-wrap:wrap}
+.specs span{flex:1;white-space:nowrap}.specs i{font-style:normal;color:var(--amber);margin-right:8px}
+.veh .cta{display:flex;gap:12px}.veh .cta .btn{flex:1}
+/* services */
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.sv{padding:33px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.sv .ic{width:48px;height:48px;border-radius:12px;background:var(--card2);display:grid;place-items:center;font-size:20px;color:var(--amber)}
+.sv h3{font:600 20px/28px 'Plus Jakarta Sans';padding-top:24px}
+.sv p{font-size:13px;line-height:21px;color:var(--mut);margin-top:11px}
+.lk{color:var(--gold);font:600 14px Inter;letter-spacing:.14px;display:inline-flex;gap:8px;align-items:center}.lk:hover{color:var(--amber)}
+/* destinations */
+.tabs{display:flex;gap:8px;overflow:auto;border-bottom:1px solid rgba(80,69,52,.3);padding-bottom:17px;margin:32px 0}
+.tabs button{background:none;border:0;border-radius:8px;padding:10px 20px;font:600 14px Inter;letter-spacing:.14px;color:var(--mut);cursor:pointer;white-space:nowrap}
+.tabs button.on{background:var(--amber);color:#261900}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.ds{overflow:hidden;padding:1px;display:flex;flex-direction:column}
+.ds .im{height:176px;position:relative;border-radius:15px 15px 0 0}
+.ds .im .pill{position:absolute;left:12px;top:12px;padding:3px 11px}
+.ds .bd{padding:20px;display:flex;flex-direction:column;flex:1;gap:16px;justify-content:space-between}
+.ds h4{font:700 20px/28px 'Plus Jakarta Sans'}
+.ds p{font-size:13px;line-height:21px;color:var(--mut);margin-top:4px}
+.ds .btn{width:100%;padding:11px 1px;font-size:12px;letter-spacing:.24px}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:48px 0}
+/* tariff */
+.tf{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:16px}
+.tf .card{padding:25px;display:flex;flex-direction:column;justify-content:space-between}
+.tf .k{font:700 11px 'Plus Jakarta Sans';letter-spacing:.55px;color:var(--gold);text-transform:uppercase}
+.tf h3{font:700 20px/28px 'Plus Jakarta Sans';padding-bottom:12px}
+.tf .rows{border-top:1px solid rgba(80,69,52,.3);padding:13px 0 12px;display:flex;flex-direction:column;gap:12px;font-size:13px;line-height:20px}
+.tf .rows div{display:flex;justify-content:space-between;gap:8px;color:var(--mut)}.tf .rows b{color:var(--tx);font-weight:600;text-align:right}
+.tf .btn{width:100%;margin-top:24px;padding:11px 1px;font-size:12px;letter-spacing:.24px;border-color:#504534}
+.ph3{display:flex;gap:8px;align-items:center;font:700 20px 'Plus Jakarta Sans';margin:64px 0 24px;color:var(--tx)}.ph3 i{font-style:normal;color:var(--amber)}
+.rt{padding:25px;border-radius:12px;display:flex;flex-direction:column;gap:8px}
+.rt .h{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.rt h4{font:600 20px/28px 'Plus Jakarta Sans'}
+.rt .tag{color:var(--gold);align-self:flex-start;padding:2px 8px;white-space:nowrap}
+.rt p{font-size:13px;line-height:20px;color:var(--mut);padding-bottom:8px;flex:1}
+.rt .b{display:flex;gap:8px;border-top:1px solid rgba(80,69,52,.3);padding-top:9px}
+.rt .b a{flex:1;text-align:center;border-radius:4px;padding:8px;font:500 12px Inter;letter-spacing:.24px;background:var(--card2)}
+.rt .b a+a{background:var(--amber);color:#261900;font-weight:600}
+.disc{margin-top:48px;display:flex;gap:12px;padding:21px;font-size:13px;line-height:21px;color:var(--mut);background:var(--card);border:1px solid var(--bd);border-radius:12px}
+.disc b{color:var(--tx)}.disc i{font-style:normal;color:var(--amber);font-size:18px}
+/* reviews */
+.rh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:64px}
+.rv{padding:33px;display:flex;flex-direction:column;justify-content:space-between}
+.st{color:var(--amber);letter-spacing:4px;font-size:16px}
+.rv q{display:block;quotes:none;font-style:italic;font-size:15px;line-height:24px;padding:15px 0 24px}
+.rv .by{border-top:1px solid rgba(80,69,52,.3);padding-top:17px}
+.rv .by b{display:block;font:600 14px/20px Inter;letter-spacing:.14px}.rv .by span{font-size:13px;color:var(--mut)}
+.pnl{max-width:672px;margin:64px auto 0;padding:33px;border-color:rgba(80,69,52,.5)}
+.pnl h3{font:700 20px/28px 'Plus Jakarta Sans';text-align:center}
+.pnl .s{font-size:13px;color:var(--mut);text-align:center;margin:8px 0 0}
+.fm{display:flex;flex-direction:column;gap:16px;padding-top:24px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font:700 11px 'Plus Jakarta Sans';letter-spacing:.88px;color:var(--mut);margin-bottom:4px}
+input,textarea{width:100%;background:#1a1b21;border:1px solid var(--bd2);border-radius:8px;padding:12px 15px;color:var(--tx);font:15px Inter;outline:0}
+input::placeholder,textarea::placeholder{color:#6b7280}
+input:focus,textarea:focus{border-color:var(--amber)}
+textarea{min-height:100px;resize:vertical}
+.stars{display:flex;gap:8px;padding:4px 0}
+.stars button{background:none;border:0;font-size:24px;line-height:1;color:#504534;cursor:pointer;transition:.15s}
+.stars button.on{color:var(--amber)}
+.msg{display:none;border-radius:8px;padding:12px 16px;font-size:14px}
+.msg.ok{background:rgba(37,211,102,.15);color:#7ee2a1;border:1px solid rgba(37,211,102,.4)}
+.msg.er{background:rgba(255,100,100,.12);color:#ff9d9d;border:1px solid rgba(255,100,100,.4)}
+.fm .btn[disabled]{opacity:.6;cursor:wait}
+/* footer */
+footer{background:var(--bg2);border-top:1px solid rgba(80,69,52,.2);padding:64px 0 0}
+.fg{display:grid;grid-template-columns:5fr 7fr;gap:32px}
+.fg h5{font:600 24px/32px 'Plus Jakarta Sans';color:var(--gold);letter-spacing:-.24px}
+.fg .tl{font:500 15px/24px Inter;margin:12px 0 11px}
+.fg .ds2{font-size:13px;line-height:21px;color:var(--mut);max-width:448px}
+.fc{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.fc div{display:flex;flex-direction:column;gap:10px;font-size:13px;line-height:20px;color:var(--mut)}
+.fc h6{font:700 11px/14px 'Plus Jakarta Sans';letter-spacing:1.1px;text-transform:uppercase}
+.fc a:hover{color:var(--gold)}.fc .ph1{color:var(--gold);font-weight:600}
+.fb{border-top:1px solid rgba(80,69,52,.2);margin-top:40px;padding:33px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.fb div{display:flex;gap:24px;flex-wrap:wrap}
+/* responsive */
+@media(max-width:1100px){.g4,.tf{grid-template-columns:repeat(2,1fr)}nav{gap:20px}.hd .tel{display:none}}
+@media(max-width:900px){
+ .w{padding:0 24px}section{padding:64px 0}
+ h1{font-size:40px;line-height:48px}h2{font-size:28px;line-height:36px}
+ .ab,.two,.fg{grid-template-columns:1fr}.vis{min-height:420px;order:2}
+ .g3{grid-template-columns:1fr 1fr}
+ .burger{display:block}
+ nav{display:none;position:absolute;top:80px;left:0;right:0;background:rgba(17,19,24,.98);flex-direction:column;padding:16px 24px;gap:12px;border-bottom:1px solid var(--bd)}
+ nav.open{display:flex}
+ .hero{padding:96px 0}
+}
+@media(max-width:620px){
+ .g3,.g4,.tf,.r2,.f3{grid-template-columns:1fr}
+ .veh .bd{padding:24px}.veh .cta{flex-direction:column}.specs{flex-direction:column}
+ .act .b1{padding:10px 14px}h1{font-size:34px;line-height:42px}
+ .rt .h{flex-direction:column}.pnl{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="w hd">
+  <a href="#top" class="logo"><b>NN CABS</b><small>Local &amp; Outstation Travels, Mettupalayam</small></a>
+  <nav id="nav">
+   <a href="#fleet">Curated Fleet</a>
+   <a href="#routes" class="on">Ghat Routes</a>
+   <a href="#services">Safety &amp; Standards</a>
+   <a href="#pricing">Pricing</a>
+   <a href="#reviews">Reviews</a>
+  </nav>
+  <div class="act">
+   <a class="tel" href="tel:+917871116262">&#9742; +91 78711 16262</a>
+   <a class="btn b1" href="#reviews">Reserve Journey</a>
+   <a class="wa" href="https://wa.me/917871116262" aria-label="WhatsApp">&#9990;</a>
+   <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+ <div class="bgi ph" data-img="hero"></div>
+ <div class="w"><div class="hin">
+  <div class="ey"><div class="p"><i></i>Your Local Travel Partner in Mettupalayam</div><span>Serving Mettupalayam and outstation destinations</span></div>
+  <h1>Your Journey,<br><em>Our Responsibility.</em></h1>
+  <p>From quick local rides to memorable family holidays, we make every journey comfortable, convenient, and easy to plan. Explore our cars, choose your destination, and let us take care of the road ahead.</p>
+  <div class="ctas">
+   <a class="btn b1" href="tel:+917871116262">&#9742; Call Now</a>
+   <a class="btn b2" href="https://wa.me/917871116262">&#9990; WhatsApp Us</a>
+   <a class="ln" href="#fleet">Explore Our Cars &rarr;</a>
+  </div>
+  <div class="trust"><span><i>&#10003;</i>Comfortable, well-maintained cars</span><span class="d">&bull;</span><span><i>&#9733;</i>Customised travel packages</span><span class="d">&bull;</span><span><i>&#9829;</i>Friendly and personal service</span></div>
+ </div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about"><div class="w ab">
+ <div class="vis ph" data-img="about"><div class="ov"><div class="n">2</div><div><b>Strictly Two Dedicated Vehicles</b><small>Zero aggregator outsourcing. Uncompromising hygiene.</small></div></div></div>
+ <div class="nar">
+  <div class="eye">About Our Travels</div>
+  <h2>Good Journeys Begin With Good Service.</h2>
+  <p class="t">At Nilgiri Chariot Travels, we believe travelling should be simple, comfortable, and stress-free. We provide local travel, airport transfers, family outings, wedding transportation, business travel, and customised outstation trips from Mettupalayam. With two vehicles and a personal approach to every booking, we focus on understanding your requirements, helping you plan your journey, and making your travel experience as convenient as possible.</p>
+  <div class="f3">
+   <div><span class="i">&#9742;</span><h4>Personal Attention</h4><p>Speak directly with us and plan your trip according to your needs.</p></div>
+   <div><span class="i">&#9873;</span><h4>Flexible Travel Plans</h4><p>Choose a destination, trip duration, and travel arrangement that suits you.</p></div>
+   <div><span class="i">&#9733;</span><h4>Comfortable Journeys</h4><p>Travel in a vehicle selected for your journey and passenger requirements.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<!-- FLEET -->
+<section id="fleet" class="alt"><div class="w">
+ <div class="vh">
+  <div><div class="eye">Curated Mountain Fleet</div><h2>Find the Right Car for Your Journey.</h2><p class="sub">Choose from our available vehicles and contact us to check suitability and pricing for your trip.</p></div>
+  <div class="chip">&#128737; 100% Sanitized &bull; Hill Climb AC Calibrated</div>
+ </div>
+ <div class="two" id="vehicles"></div>
+</div></section>
+
+<!-- SERVICES -->
+<section id="services"><div class="w">
+ <div class="ctr"><div class="eye">Tailored Transit</div><h2>Travel That Fits Your Plans.</h2><p class="sub">Every journey is different. Choose the kind of travel you need, and we will help you work out the details.</p></div>
+ <div class="g3" id="svc"></div>
+</div></section>
+
+<!-- DESTINATIONS -->
+<section id="destinations" style="padding-top:0"><div class="w">
+ <div class="eye">Destination Itineraries</div><h2>Where Would You Like to Go?</h2>
+ <p class="sub">From the hills around Mettupalayam to popular destinations across South India, discover places you can explore with us.</p>
+ <div class="tabs" id="tabs"></div>
+ <div class="g4" id="dest"></div>
+</div></section>
+
+<!-- PRICING -->
+<section id="pricing" class="alt"><div class="w">
+ <div class="ctr" style="margin-bottom:48px"><div class="eye">Transparent Tariffs</div><h2>Simple Pricing. Clear Communication.</h2><p class="sub">We want you to understand your travel costs before your journey begins. Contact us with your route and travel dates for a quote based on your requirements.</p></div>
+ <div class="tf" id="tariff"></div>
+ <div class="ph3" id="routes"><i>&#10148;</i>Most Requested Routes From Mettupalayam</div>
+ <div class="g3" id="rts" style="align-items:stretch"></div>
+ <div class="disc"><i>&#9888;</i><div><b>Fare Policy Notice:</b> Final fares depend on the selected vehicle, journey distance, trip duration, applicable waiting charges, tolls, parking, driver allowance, and one-way or round-trip requirements. Please confirm the complete fare before booking.</div></div>
+</div></section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="alt"><div class="w">
+ <div class="rh">
+  <div><div class="eye">Customer Experiences</div><h2>Experiences That Matter</h2><p class="sub">Read what travellers who scaled the Nilgiri hills with us have to say.</p></div>
+  <a class="btn b2" href="#reviews" style="padding:11px 21px">&#9733; View Our Google Reviews (4.98/5)</a>
+ </div>
+ <div class="g3" id="rvs"></div>
+
+ <div class="card pnl">
+  <h3>Share Your Journey Experience</h3>
+  <p class="s">Traveled with us recently? We value your direct feedback.</p>
+  <div class="fm" id="reviewForm">
+   <div class="r2">
+    <div><label for="fName">Your Name</label><input id="fName" placeholder="e.g. Ramesh K." autocomplete="name"></div>
+    <div><label for="fRoute">Route / Service Used</label><input id="fRoute" placeholder="e.g. Mettupalayam to Ooty"></div>
+   </div>
+   <div><label>Rating</label><div class="stars" id="stars"></div></div>
+   <div><label for="fReview">Your Review</label><textarea id="fReview" placeholder="Describe vehicle cleanliness, driving safety, and overall convenience..."></textarea></div>
+   <div class="msg ok" id="okMsg">Thank you! Your review has been submitted.</div>
+   <div class="msg er" id="errMsg">Something went wrong. Please try again.</div>
+   <button class="btn b1" id="submitBtn" type="button">Submit Review</button>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer>
+ <div class="w">
+  <div class="fg">
+   <div><h5>Nilgiri Chariot Travels</h5><p class="tl">Your Destination. Your Journey. Our Care.</p><p class="ds2">Local and outstation car travels from Mettupalayam, with personalised travel arrangements for families, tourists, and business travellers across the Western Ghats.</p></div>
+   <div class="fc">
+    <div><h6>Discover</h6><a href="#fleet">Fleet Specs</a><a href="#routes">Ghat Route Weather</a><a href="#destinations">Ooty &amp; Coonoor Charters</a></div>
+    <div><h6>Standards</h6><a href="#services">Chauffeur Protocol</a><a href="tel:+917871116262">Direct Helpline</a><a href="#pricing">Terms of Transit</a></div>
+    <div><h6>Base</h6><span>Mettupalayam Railway Jn</span><span>Coimbatore District, TN</span><a class="ph1" href="tel:+917871116262">+91 78711 16262</a></div>
+   </div>
+  </div>
+  <div class="fb"><span>&copy; 2024 Nilgiri Chariot Travels Mettupalayam. Precision Nilgiri Escapes. All rights reserved.</span><div><a href="#top">Privacy Policy</a><a href="#top">Safety Standards</a><a href="#top">Tamil Nadu Motor Vehicle Compliance</a></div></div>
+ </div>
+</footer>
+
+<script>
+/* ===== CONFIG ===== */
+var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxK1bOAc8rcAHBwigS7W4L1emsxiUc0IW9NUM0YQgC45TB5OF-M1-0irR6SArP822D3xw/exec";
+
+/* Photos from Figma. These Figma links expire after ~7 days: save the images next to this file and replace the URLs. */
+var IMG = {
+ hero:"https://www.figma.com/api/mcp/asset/006cb81c-7b15-4f26-ac94-19392d04b8a9.png",
+ about:"https://www.figma.com/api/mcp/asset/1e641182-9235-47cf-91e5-8c521938ca31.png",
+ sedan:"https://www.figma.com/api/mcp/asset/33d42847-4c03-4481-8da0-35256c04090c.png",
+ suv:"https://www.figma.com/api/mcp/asset/c39fffb3-4be1-4892-8493-332ce3d1704b.png",
+ a:"https://www.figma.com/api/mcp/asset/3474527f-c506-487b-95d0-3164d2e63eb8.png",
+ b:"https://www.figma.com/api/mcp/asset/43273d08-0e3b-453b-805d-389a7cb72ca5.png"
+};
+function bg(k){return "background-image:url('"+IMG[k]+"')"}
+function $(id){return document.getElementById(id)}
+
+/* ===== DATA ===== */
+var vehicles=[
+ {img:"sedan",badge:"Premium Sedan • 2023 Model",price:"Custom Nilgiri Tariff",name:"Executive Touring Sedan",tag:"Sedan / Dual AC",suit:"Suitable for: Local rides, small-family trips, airport transit, and selected outstation journeys with whisper-quiet cabin acoustics.",specs:["4 + 1 Pax","2 Large + 2 Small","Full Climate"]},
+ {img:"suv",badge:"Spacious SUV • 2024 Model",price:"Custom Ghat Tour Tariff",name:"Spacious Luxury Family SUV",tag:"SUV / MUV / AC",suit:"Suitable for: Family holidays, sightseeing, high-clearance hairpin climbs, and selected longer South India journeys.",specs:["6 + 1 Guests","4 Large + Carrier","Hill Stabilizer"]}
+];
+var services=[
+ ["&#9873;","1. LOCAL TRAVELS","Convenient travel around Mettupalayam, railway station, Bhavani river, shopping, and town errands with zero parking stress.","Enquire Now"],
+ ["&#9825;","2. FAMILY TRIPS","Relaxed family outing or weekend getaway to Nilgiris tea estates, viewpoint stopovers, viewpoints, and picnic spots.","Plan a Family Trip"],
+ ["&#10084;","3. WEDDING AND MARRIAGE TRAVEL","Transportation for wedding guests, receptions, ceremonies, bride/groom escort, and multi-day hall shuttles.","Enquire for an Event"],
+ ["&#9993;","4. CORPORATE TRAVEL","Executive travel for meetings, site inspections, industrial corridors in Coimbatore, Tiruppur, and mountain estate retreats.","Request a Quote"],
+ ["&#9992;","5. AIRPORT AND RAILWAY TRANSFERS","Pre-arranged punctual pickups & drops for Coimbatore (CJB) airport and Mettupalayam heritage Nilgiri Mountain Railway (Toy Train).","Arrange a Pickup"],
+ ["&#9784;","6. CUSTOMISED OUTSTATION TOURS","Scenic routes across South India with bespoke tea halts, forest safari crossings, temple circuits, and multi-day itineraries.","Create My Trip"]
+];
+var tabs=["Near Mettupalayam","Tamil Nadu","Kerala","Karnataka","Andhra Pradesh"];
+var dests=[
+ {n:"Ooty",i:"a",d:"Cool mountain weather, tea gardens, Botanical Gardens, and Doddabetta…",c:[0,1]},
+ {n:"Coonoor",i:"b",d:"Serene tea plantations, Sims Park, Dolphin's Nose, and colonial heritage.",c:[0,1]},
+ {n:"Kotagiri",i:"a",d:"Green tranquil landscapes, quiet estates, Catherine Falls, and…",c:[0,1]},
+ {n:"Coimbatore",i:"b",d:"Major city hub for shopping, medical corridors, IT parks, and CJB airport.",c:[0,1]},
+ {n:"Black Thunder",i:"a",d:"Popular water theme park outing situated right at the foot of the Nilgiri…",c:[0,1]},
+ {n:"Bhavanisagar Dam",i:"b",d:"One of the world's largest earthen dams amidst calm nature and breeze.",c:[0,1]},
+ {n:"Siruvani",i:"a",d:"Pristine forest surroundings, crystal waterfalls, and renowned sweet…",c:[0,2]},
+ {n:"Valparai",i:"b",d:"Scenic 40-hairpin climb through Anaimalai hills, lion-tailed macaques,…",c:[0,1]}
+];
+var tariffs=[
+ ["Local Package","Local Travel",[["Starting fare:","Custom Local Rate"],["Min duration:","4 Hrs / 40 Kms"],["Extra km:","Flat Transparent"]],"Get Local Fare"],
+ ["Inter-State & Dist","Outstation Travel",[["Rate per km:","Competitive Slab"],["Min distance:","250 km / Day"],["Interstate permit:","At Actuals"]],"Calculate My Trip Quote"],
+ ["Direct Drops","One-Way Trips",[["Routes available:","Airport / Ghat"],["Fare basis:","Fixed Point-to-Point"],["Tolls included:","Pre-quoted"]],"Check One-Way Fare"],
+ ["Holiday Circuits","Round-Trip Packages",[["Daily package:","All-Inclusive Day"],["Driver allowance:","Standard Flat Billed"],["Multi-day halts:","Included"]],"Request Round-Trip Quote"]
+];
+var routes=[
+ ["Ooty","~52 km","Scenic ghat road via Kallar, Burliar, and Coonoor with hairpin ascents."],
+ ["Coonoor","~35 km","Direct misty climb past Sims Park and lush Runnymede tea valley slopes."],
+ ["Kotagiri","~33 km","Peaceful, less congested ghat road with gentle twists and fresh hill breezes."],
+ ["Coimbatore","~38 km","Smooth 4-lane plain highway connecting CJB Airport, Gandhipuram & Hospitals."],
+ ["Wayanad","~160 km","Interstate forest border crossing via Mudumalai and Sultan Bathery."],
+ ["Munnar","~210 km","Scenic Anamalai wildlife border route via Pollachi and Udumalpet."]
+];
+var reviews=[
+ ["Picked our family up straight from the Mettupalayam Nilgiri Express train early in the morning. The SUV was spotless, pristine AC, and the chauffeur handled the 36 hairpin bends up to Ooty with incredible smoothness.","Anand V. & Family","Chennai • Ooty Mountain Charter"],
+ ["Needed a reliable executive drop to Coimbatore Airport from Coonoor during heavy monsoon mist. Nilgiri Chariot was punctual to the minute, drove with total poise, and provided transparent billing.","Dr. Radhika Menon","Bengaluru • Airport Transfer"],
+ ["We booked the full 3-day Kotagiri and Wayanad circuit. Having a dedicated owner-driver who knows every scenic view and safe tea stop makes all the difference compared to commercial aggregators.","Siddharth & Sneha","Coimbatore • 3-Day Custom Outstation"]
+];
+var WA="https://wa.me/917871116262?text=";
+
+/* ===== RENDER ===== */
+document.querySelectorAll("[data-img]").forEach(function(e){e.setAttribute("style",bg(e.dataset.img))});
+
+$("vehicles").innerHTML=vehicles.map(function(v){return '<article class="card veh"><div class="im ph" style="'+bg(v.img)+'"><span class="pill">'+v.badge+'</span><div class="pr">Indicative: <b>'+v.price+'</b></div></div><div class="bd"><div class="tp"><h3>'+v.name+'</h3><span class="tag">'+v.tag+'</span></div><p class="su">'+v.suit+'</p><div class="specs"><span><i>&#9786;</i>'+v.specs[0]+'</span><span><i>&#9638;</i>'+v.specs[1]+'</span><span><i>&#10052;</i>'+v.specs[2]+'</span></div><div class="cta"><a class="btn b2" href="#about">View Vehicle</a><a class="btn b1" href="'+WA+encodeURIComponent("Hi, I'd like to book the "+v.name)+'">Book This Car</a></div></div></article>'}).join("");
+
+$("svc").innerHTML=services.map(function(s){return '<article class="card sv"><div><div class="ic">'+s[0]+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div><a class="lk" href="'+WA+encodeURIComponent("Hi, I'd like to enquire about "+s[1].replace(/^\d\.\s/,""))+'">'+s[3]+' &rarr;</a></article>'}).join("");
+
+var cur=0;
+function renderDest(){
+ var list=dests.filter(function(d){return d.c.indexOf(cur)>-1});
+ $("dest").innerHTML=list.length?list.map(function(d){return '<article class="card ds"><div class="im ph" style="'+bg(d.i)+'"><span class="pill">Nilgiri Hill Range</span></div><div class="bd"><div><h4>'+d.n+'</h4><p>'+d.d+'</p></div><a class="btn b2" href="'+WA+encodeURIComponent("Hi, I'd like details for a trip to "+d.n)+'">View Trip &rarr;</a></div></article>'}).join(""):'<div class="empty">Custom trips available &mdash; call or WhatsApp us to plan your journey.</div>';
+ $("tabs").innerHTML=tabs.map(function(t,i){return '<button class="'+(i===cur?"on":"")+'" data-i="'+i+'">'+t+'</button>'}).join("");
+}
+$("tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(b){cur=+b.dataset.i;renderDest()}});
+renderDest();
+
+$("tariff").innerHTML=tariffs.map(function(t){return '<article class="card"><div><div class="k">'+t[0]+'</div><h3>'+t[1]+'</h3><div class="rows">'+t[2].map(function(r){return '<div>'+r[0]+' <b>'+r[1]+'</b></div>'}).join("")+'</div></div><a class="btn b2" href="'+WA+encodeURIComponent("Hi, I need a quote for "+t[1])+'">'+t[3]+'</a></article>'}).join("");
+
+$("rts").innerHTML=routes.map(function(r){var t="Mettupalayam to "+r[0];return '<article class="card rt"><div class="h"><h4>'+t+'</h4><span class="tag">'+r[1]+'</span></div><p>'+r[2]+'</p><div class="b"><a href="tel:+917871116262">Call for Fare</a><a href="'+WA+encodeURIComponent("Hi, please share the fare for "+t)+'">WhatsApp for Fare</a></div></article>'}).join("");
+
+$("rvs").innerHTML=reviews.map(function(r){return '<article class="card rv"><div><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><q>"'+r[0]+'"</q></div><div class="by"><b>'+r[1]+'</b><span>'+r[2]+'</span></div></article>'}).join("");
+
+/* ===== NAV ===== */
+$("burger").onclick=function(){$("nav").classList.toggle("open")};
+$("nav").addEventListener("click",function(){$("nav").classList.remove("open")});
+
+/* ===== REVIEW FORM ===== */
+var rating=0;
+function paintStars(n){[].forEach.call($("stars").children,function(b,i){b.classList.toggle("on",i<n)})}
+for(var i=1;i<=5;i++){(function(n){
+ var b=document.createElement("button");b.type="button";b.innerHTML="&#9733;";b.setAttribute("aria-label",n+" star"+(n>1?"s":""));
+ b.onmouseenter=function(){paintStars(n)};b.onclick=function(){rating=n;paintStars(n)};
+ $("stars").appendChild(b);
+})(i)}
+$("stars").onmouseleave=function(){paintStars(rating)};
+
+function showSuccess(){
+ $("errMsg").style.display="none";$("okMsg").style.display="block";
+ $("fName").value=$("fRoute").value=$("fReview").value="";rating=0;paintStars(0);
+ $("submitBtn").disabled=false;$("submitBtn").textContent="Submit Review";
+}
+function showError(){
+ $("okMsg").style.display="none";$("errMsg").style.display="block";
+ $("submitBtn").disabled=false;$("submitBtn").textContent="Submit Review";
+}
+
+$("submitBtn").onclick=function(){
+ var name=$("fName").value.trim(),route=$("fRoute").value.trim(),review=$("fReview").value.trim();
+ if(!name||!route||!rating||!review){
+  $("okMsg").style.display="none";$("errMsg").textContent="Please fill in your name, route, rating and review.";$("errMsg").style.display="block";return;
+ }
+ $("errMsg").textContent="Something went wrong. Please try again.";
+ $("submitBtn").disabled=true;$("submitBtn").textContent="Submitting…";
+ var url=SCRIPT_URL+"?"+new URLSearchParams({name:name,route:route,rating:rating,review:review});
+ fetch(url,{method:"GET",mode:"no-cors"}).then(function(){showSuccess()}).catch(function(){showError()});
+};
+</script>
+</body>
+</html>
